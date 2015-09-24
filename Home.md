@@ -4,10 +4,10 @@ The MetaEdit+ plugin for Eclipse provides integration between MetaEdit+ and Ecli
 
 The integration between MetaEdit+ models and Eclipse includes:
 
-    launching MetaEdit+ from Eclipse and logging in, opening MetaEdit+ projects and starting its API,
-    showing the MetaEdit+ model hierarchy in an Eclipse tree view,
-    opening and editing MetaEdit+ models from Eclipse,
-    running generators on MetaEdit+ models, and importing the results as Eclipse solutions. 
+* launching MetaEdit+ from Eclipse and logging in, opening MetaEdit+ projects and starting its API,
+* showing the MetaEdit+ model hierarchy in an Eclipse tree view,
+* opening and editing MetaEdit+ models from Eclipse,
+* running generators on MetaEdit+ models, and importing the results as Eclipse solutions. 
 
 See installation instructions, getting started and the plugin guide for details.
 
