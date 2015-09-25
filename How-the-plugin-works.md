@@ -6,11 +6,11 @@ When the plugin starts it will search for an existing open API connection to Met
 
 When using the plugin for first time there is no settings file and no open API connection to MetaEdit+. In this case the plugin tries to calculate the values that are needed for launching MetaEdit+ and shows them in a dialog to user. When the user has checked and edited them if needed, MetaEdit+ can be launched by clicking the ‘Open MetaEdit+’ button. The launch parameters are also saved in the ‘default.mer’ file in the workspace root directory, and will be read when the plugin is next launched without an API connection.
 
-
+![](https://cloud.githubusercontent.com/assets/9478151/10095471/c3bf8ff8-6372-11e5-992d-15c4b518bb71.PNG)
 
 Below you can see a state diagram showing the plugin initialization process.
 
-Kuva 2
+![](https://cloud.githubusercontent.com/assets/9478151/10095475/c3cfdc46-6372-11e5-82cb-79adb0eec3cc.png)
 
 ## Instructions for Metamodelers
 
