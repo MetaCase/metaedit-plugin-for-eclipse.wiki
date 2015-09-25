@@ -21,8 +21,8 @@ The generation and import process contains stages in which the plugin writes a p
 
 In the first stage a plugin.ini file for MetaEdit+ is written in the MetaEdit+ working directory. Once the user has chosen to run a generator the file is created. The plugin.ini file contains information from the application (Eclipse in this case) that calls MetaEdit+. It also contains the Eclipse workspace path in which the MetaEdit+ generator is supposed to generate the source code files. Below you can see an example of the plugin.ini file content.
 
-`IDE=eclipse`
-`workspace=C:\user\Documents and settings\workspace\`
+    `IDE=eclipse`
+    `workspace=C:\user\Documents and settings\workspace\`
 
 The file and its content allow the generator in MetaEdit+ to see that it is being used from another program. The generator can thus change its behaviour, e.g. instead of compiling and opening generated code itself, it can just generate the source code and project resource files that are needed for importing and building the project in Eclipse. The plugin removes the plugin.ini file at the end of the process.
 
