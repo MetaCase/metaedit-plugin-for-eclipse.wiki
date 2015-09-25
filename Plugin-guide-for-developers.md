@@ -54,6 +54,6 @@ The most common scenario for the plugin is for the generated source code to end 
 
 ### Extending the plugin
 
-You can easily modify the plugin to add extra functions that you'd like, or to change the existing behaviour. MetaEdit+ commands, for example commit and abandon or editing the graphs programmatically, are available via the API similarly to the commands that are used in this plugin. For more information, see the API section in the MetaEdit+ manual and the [source code](https://github.com/MetaCase/metaedit-plugin-for-eclipse) of this plugin.
+You can easily modify the plugin to add extra functions that you'd like, or to change the existing behaviour. MetaEdit+ commands, for example commit and abandon or editing the graphs programmatically, are available via the API similarly to the commands that are used in this plugin. For more information, see the API section in the MetaEdit+ manual and the [source code](https://github.com/MetaCase/metaedit-plugin-for-eclipse/tree/master/com.metacase.graphbrowser) of this plugin.
 
 The instructions of how to export and install your plugin are [here](https://github.com/MetaCase/metaedit-plugin-for-eclipse/wiki/Installation-instructions). 
