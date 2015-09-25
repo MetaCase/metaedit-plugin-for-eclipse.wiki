@@ -1,5 +1,3 @@
-## Plugin functions
-
 This is a usage guide page for functions of the MetaEdit+ plugin for Eclipse.
 
 ### Commands
