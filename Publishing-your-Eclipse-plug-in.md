@@ -31,24 +31,24 @@ This is the simpler of these two options. It produces a single JAR file which ca
 
 Next, create an Eclipse Update Site project.
 
-    Select File | New | Project | Plug-in Development | Update Site Project and click “Next”. Give a name for the Project and click “Finish”. 
+* Select File | New | Project | Plug-in Development | Update Site Project and click “Next”. Give a name for the Project and click “Finish”. 
 
-    Add a new feature category to the Update Site. This category is shown to the user when the update site content is loaded in the Eclipse plug-in installation wizard. To add a feature, select Add Feature and select the created feature from the list. When the feature is included, click “Build All” to build the plug-ins into one feature. 
+* Add a new feature category to the Update Site. This category is shown to the user when the update site content is loaded in the Eclipse plug-in installation wizard. To add a feature, select Add Feature and select the created feature from the list. When the feature is included, click “Build All” to build the plug-ins into one feature. 
 
 When you have a plug-in, feature and update site project you may want to provide an update to a feature that you have published before. Starting from the plug-in, increase the version number in the plug-in manifest file. Next, open feature.xml file from the feature project and increase the version number. This is shown to the user when the new update is installed through the wizard. Finally, open the site.xml file located in the Update Site project. On the Site Map, open the category in the tree and select one of the existing features under that category. Click “Add Feature”, select the new feature with the updated version number and click “Build All” to build the feature. Don't worry that your new feature is shown differently from the old ones, which are grayed out and named features/*.
 
 The update site project needs to be uploaded to the Internet so that people can download it to their own Eclipse. Place the content of the Update site project on the server. Put the site.xml in the root folder of the URL path. Placing the updated project in the same location as the previous version will allow users to see this as an update to the existing plug-in. For example, the Graph Browser update site project is located at:
 
-http://metaedit-plugin-for-eclipse.googlecode.com/svn/trunk/MEplusGraphBrowser/
+    http://metaedit-plugin-for-eclipse.googlecode.com/svn/trunk/MEplusGraphBrowser/
 
 and contains the following files and folders:
 
-    features/
-        com.metacase.graphbrowser.feature_1.0.0.jar
-        com.metacase.graphbrowser.feature_1.0.1.jar 
-    plugins/
-        com.metacase.graphbrowser_1.0.0.jar
-        com.metacase.graphbrowser_1.0.1.jar 
-    artifacts.jar
-    content.jar
-    site.xml 
+* features/
+  * com.metacase.graphbrowser.feature_1.0.0.jar
+  * com.metacase.graphbrowser.feature_1.0.1.jar 
+* plugins/
+  * com.metacase.graphbrowser_1.0.0.jar
+  * com.metacase.graphbrowser_1.0.1.jar 
+* artifacts.jar
+* content.jar
+* site.xml
