@@ -1,6 +1,8 @@
+## Plugin functions
+
 This is a usage guide page for functions of the MetaEdit+ plugin for Eclipse.
 
-## Commands
+### Commands
 
 The plugin provides commands that may be used from buttons in the views toolbar or by selecting a graph from the tree and clicking the mouse right button.
 
