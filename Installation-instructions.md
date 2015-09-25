@@ -13,4 +13,4 @@ There are two alternative ways of installing the plugin:
 * Install the plugin from the update site. Open Eclipse and choose **Help | Install New Software**, set the update site to `http://metaedit-plugin-for-eclipse.googlecode.com/svn/trunk/MEplusGraphBrowser/` and follow the instructions in the wizard.
 * Download the plugin as a single JAR file from [here](https://github.com/MetaCase/metaedit-plugin-for-eclipse/releases). Place it in the plugins folder under your Eclipse installation folder. 
 
-For using the plugin see the getting started page. 
+For using the plugin see the [getting started](https://github.com/MetaCase/metaedit-plugin-for-eclipse/wiki/Getting-started) page. 
