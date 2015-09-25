@@ -1,6 +1,6 @@
 ## Install Eclipse
 
-Download and install [Eclipse](http://eclipse.org/downloads/). (Tested with Eclipse IDE for Java EE Developers and Eclipse Classic)
+Download and install [Eclipse](http://eclipse.org/downloads/). (Tested with [Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/marsr))
 
 ## Install MetaEdit+
 
