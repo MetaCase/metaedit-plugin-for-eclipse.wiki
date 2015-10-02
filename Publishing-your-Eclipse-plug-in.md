@@ -49,16 +49,28 @@ When you have a plug-in, feature and update site project you may want to provide
 
 The update site project needs to be uploaded to the Internet so that people can download it to their own Eclipse. Place the content of the Update site project on the server. Put the site.xml in the root folder of the URL path. Placing the updated project in the same location as the previous version will allow users to see this as an update to the existing plug-in. For example, the Graph Browser update site project is located at:
 
-    http://metaedit-plugin-for-eclipse.googlecode.com/svn/trunk/MEplusGraphBrowser/
+    https://bintray.com/metacase/metaedit-plugin-for-eclipse/GraphBrowser
 
 and contains the following files and folders:
 
 * features/
-  * com.metacase.graphbrowser.feature_1.0.0.jar
-  * com.metacase.graphbrowser.feature_1.0.1.jar 
+  * com.metacase.graphborwser.feature_0.1.6.jar
+  * com.metacase.graphborwser.feature_0.1.7.jar
+  * com.metacase.graphborwser.feature_1.0.0.jar
+  * com.metacase.graphborwser.feature_1.0.1.jar
+  * com.metacase.graphborwser.feature_1.0.3.jar
+  * com.metacase.graphborwser.feature_1.0.4.jar
+  * com.metacase.graphborwser.feature_1.0.5.jar
+  * com.metacase.graphborwser.feature_1.0.6.jar
 * plugins/
-  * com.metacase.graphbrowser_1.0.0.jar
-  * com.metacase.graphbrowser_1.0.1.jar 
+  * com.metacase.graphbrowser _0.1.6.jar
+  * com.metacase.graphbrowser _0.1.7.jar
+  * com.metacase.graphbrowser _1.0.0.jar
+  * com.metacase.graphbrowser _1.0.1.jar
+  * com.metacase.graphbrowser _1.0.3.jar
+  * com.metacase.graphbrowser _1.0.4.jar
+  * com.metacase.graphbrowser _1.0.5.jar
+  * com.metacase.graphbrowser _1.0.6.jar
 * artifacts.jar
 * content.jar
 * site.xml
