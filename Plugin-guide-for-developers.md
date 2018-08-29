@@ -31,7 +31,7 @@ While generating the source code, MetaEdit+ writes the main class name and the p
 
 For example normal Java project generation from Eclipse will make the generator to write in the plugin.ini file
 
-    classToLaunch=com.metacase.watch.generated.WtachModels
+    classToLaunch=com.metacase.watch.generated.WatchModels
 
 Android generation would cause the generator to write
 
@@ -40,7 +40,7 @@ Android generation would cause the generator to write
 
 that would tell the Eclipse plugin not to run any class after importing the project to Eclipse.
 
-The project import automates otherwise manual actions like choosing to create a new project from the File menu and going through the wizard to create a new project. While these actions could be left for the user, the plugin aims to automate integration between code generated from MetaEdit+ and Eclipse. To provide this automation the MetaEdit+ generator creates Eclipse project resource files that are needed for opening the project in Eclipse, and the Eclipse plugin provides the project import, build and launch commands.
+The project import automates manual actions like choosing to create a new Eclipse project from the File menu and going through the wizard to create a new project. While these actions could be left to the user, the plugin aims to automate integration between code generated from MetaEdit+ and Eclipse. To provide this automation the MetaEdit+ generator creates Eclipse project resource files that are needed for opening the project in Eclipse, and the Eclipse plugin provides the project import, build and launch commands.
 
 ### Writing your own generator
 
