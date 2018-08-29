@@ -14,8 +14,8 @@ When running, the plugin will show the hierarchy of your models from MetaEdit+. 
 
 ![](https://cloud.githubusercontent.com/assets/9478151/10095468/c3b0c36a-6372-11e5-8c6f-8eeb8445fe7e.PNG)
 
-In MetaEdit+ 5.0 and 5.1, the Digital Watch example has been updated to show the plugin's ability to import generated code into an Eclipse project. To see this:
+Since MetaEdit+ 5.0, the Digital Watch example has been updated to show the plugin's ability to import generated code into an Eclipse project. To see this:
 
 * Select the top-level graph in the plugin
-* Choose **Edit Graph Properties** from the pop-up menu and set the **Generation target platform** to **Java: Windows** or **Java: API**
+* Choose **Edit Graph Properties** from the pop-up menu and set the **Generation target platform** to **Java: Windows** (or Linux or Mac OS X). If on Windows you could alternatively choose **Java: API**
 * Press the plugin's Run Autobuild toolbar button.
